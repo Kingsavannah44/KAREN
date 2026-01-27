@@ -5,6 +5,63 @@
   box-sizing: border-box;
 }
 
+/* Preloader */
+#preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid rgba(255, 215, 0, 0.3);
+  border-top: 5px solid #ffd700;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Keyframes for multidirectional slide */
+@keyframes slideFromLeft {
+  0% { transform: translateX(-100%); opacity: 0; }
+  20% { transform: translateX(0); opacity: 1; }
+  80% { transform: translateX(0); opacity: 1; }
+  100% { transform: translateX(-100%); opacity: 0; }
+}
+
+@keyframes slideFromRight {
+  0% { transform: translateX(100%); opacity: 0; }
+  20% { transform: translateX(0); opacity: 1; }
+  80% { transform: translateX(0); opacity: 1; }
+  100% { transform: translateX(100%); opacity: 0; }
+}
+
+@keyframes slideFromTop {
+  0% { transform: translateY(-100%); opacity: 0; }
+  20% { transform: translateY(0); opacity: 1; }
+  80% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-100%); opacity: 0; }
+}
+
+@keyframes slideFromBottom {
+  0% { transform: translateY(100%); opacity: 0; }
+  20% { transform: translateY(0); opacity: 1; }
+  80% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(100%); opacity: 0; }
+}
+
 body {
   font-family: "Inter", sans-serif;
   line-height: 1.6;
@@ -414,6 +471,8 @@ section h2 {
     transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
     border: 1px solid rgba(255, 215, 0, 0.2);
+    opacity: 0;
+    animation: slideFromLeft 4s ease-in-out infinite;
 }
 
 .project:hover {
@@ -422,10 +481,26 @@ section h2 {
     border-color: rgba(255, 215, 0, 0.5);
 }
 
-.project img {
+.project img,
+.project video {
   width: 100%;
   height: 200px;
   object-fit: cover;
+}
+
+.project:nth-child(4n+2) {
+  animation: slideFromRight 4s ease-in-out infinite;
+  animation-delay: 1s;
+}
+
+.project:nth-child(4n+3) {
+  animation: slideFromTop 4s ease-in-out infinite;
+  animation-delay: 2s;
+}
+
+.project:nth-child(4n) {
+  animation: slideFromBottom 4s ease-in-out infinite;
+  animation-delay: 3s;
 }
 
 .project h3 {
