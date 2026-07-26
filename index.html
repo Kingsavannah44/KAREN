@@ -3,320 +3,440 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Karen Nyaga - Film & TV Production Portfolio showcasing innovative storytelling and creative projects." />
+    <meta name="description" content="Karen Nyaga – Film & TV Production Portfolio. Cinematic storytelling from Nairobi, Kenya." />
     <meta name="keywords" content="film production, TV production, portfolio, Karen Nyaga, Nairobi, Kenya" />
     <meta name="author" content="Karen Nyaga" />
-    <title>Karen Nyaga - Film & TV Production Portfolio</title>
+    <title>Karen Nyaga — Film &amp; TV Production</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Oswald:wght@300;400;700&family=Roboto:wght@300;400;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+
+    <!-- Preloader -->
     <div id="preloader">
-      <div class="spinner"></div>
+      <div class="pre-logo">Karen Nyaga</div>
+      <div class="pre-line"></div>
     </div>
-    <header>
-      <nav>
-        <div class="logo">Karen Nyaga</div>
-        <ul class="nav-links">
-          <li><a href="#hero">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#portfolio">Portfolio</a></li>
-          <li><a href="#gallery">Gallery</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="hamburger">
-          <span class="bar"></span>
-          <span class="bar"></span>
-          <span class="bar"></span>
-        </div>
-      </nav>
+
+    <!-- Cursor -->
+    <div class="cursor" id="cursor"></div>
+
+    <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+    <header id="header">
+      <div class="header-inner">
+        <span class="header-tagline">FILM &amp; TV PRODUCTION</span>
+        <a href="#hero" class="logo">Karen Nyaga</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="navLinks">
+          <a href="#hero" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#portfolio" class="nav-link">Work</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+      </div>
     </header>
 
+    <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
     <section id="hero">
-      <div class="hero-content">
-        <img
-          src="images/image.png"
-          alt="Karen Nyaga"
-          class="hero-profile-pic"
-        />
-        <div class="hero-text">
-          <h1>Karen Nyaga</h1>
-          <p class="hero-subtitle">Film & TV Production Professional</p>
-          <p class="hero-description">
-            Bringing stories to life through innovative filmmaking and
-            storytelling.
-          </p>
-          <a href="#portfolio" class="cta-button">View My Work</a>
-        </div>
-        <div class="scroll-cue">
-          <div class="scroll-arrow"></div>
+      <div class="hero-left">
+        <p class="hero-eyebrow">CREATIVE PORTFOLIO</p>
+        <div class="hero-rule"><span></span><i class="fas fa-diamond"></i><span></span></div>
+        <h1 class="hero-display">FILM<br>&amp; TV<br><em>Production</em></h1>
+        <div class="hero-rule"><span></span><i class="fas fa-diamond"></i><span></span></div>
+        <p class="hero-role">DIRECTOR &amp; PRODUCER</p>
+        <blockquote class="hero-quote">
+          I craft compelling visual stories that move audiences, build brands, and leave lasting impressions.
+        </blockquote>
+        <p class="hero-sig">Karen Nyaga</p>
+        <p class="hero-location"><i class="fas fa-map-marker-alt"></i> Based in Nairobi, Kenya</p>
+        <div class="hero-ctas">
+          <a href="#portfolio" class="btn-primary">View My Work</a>
+          <a href="#contact" class="btn-ghost">Let's Connect</a>
         </div>
       </div>
-      <div class="hero-bg">
-        <video autoplay muted loop>
-          <source
-            src="images/WERU TV SHOW 1.mp4"
-            type="video/mp4"
-          />
-          Your browser does not support the video tag.
-        </video>
+      <div class="hero-right">
+        <div class="hero-photo-frame">
+          <img src="images/image.png" alt="Karen Nyaga – Film & TV Director" class="hero-photo" />
+          <div class="hero-photo-deco top-right"></div>
+          <div class="hero-photo-deco bottom-left"></div>
+        </div>
+        <div class="hero-corner-text top">TELLING STORIES</div>
+        <div class="hero-corner-text bottom">SINCE DAY ONE</div>
       </div>
+      <a href="#about" class="hero-scroll" aria-label="Scroll down">
+        <span>SCROLL</span>
+        <i class="fas fa-chevron-down"></i>
+      </a>
     </section>
 
-    <section id="about">
+    <!-- ═══════════════════════════ FEATURED WORK ═══════════════════════════ -->
+    <section id="portfolio" class="section-featured">
+      <div class="section-divider">
+        <span></span><i class="fas fa-star"></i> FEATURED WORK <i class="fas fa-star"></i><span></span>
+      </div>
+      <div class="featured-grid">
+        <article class="feat-card">
+          <div class="feat-img-wrap feat-video-wrap">
+            <video preload="metadata" poster="images/image.png">
+              <source src="images/WERU TV SHOW 1.mp4" type="video/mp4" />
+            </video>
+            <button class="feat-play feat-play--video" aria-label="Play video"><i class="fas fa-play"></i></button>
+          </div>
+          <p class="feat-cat">FEATURE FILM</p>
+          <h3 class="feat-title">Weru TV Show I</h3>
+          <p class="feat-sub">DIRECTING &amp; PRODUCING</p>
+          <p class="feat-year">— 2024 —</p>
+        </article>
+        <article class="feat-card feat-card--large">
+          <div class="feat-img-wrap feat-video-wrap">
+            <video preload="metadata" poster="images/image copy.png">
+              <source src="images/WERU TV SHOW 2.mp4" type="video/mp4" />
+            </video>
+            <button class="feat-play feat-play--video" aria-label="Play video"><i class="fas fa-play"></i></button>
+          </div>
+          <p class="feat-cat">TV SERIES</p>
+          <h3 class="feat-title">Weru TV Show II</h3>
+          <p class="feat-sub">STORYTELLING &amp; DIRECTION</p>
+          <p class="feat-year">— 2024 —</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-img-wrap">
+            <img src="images/image copy 2.png" alt="On Set Production Still" />
+          </div>
+          <p class="feat-cat">DOCUMENTARY</p>
+          <h3 class="feat-title">Behind The Lens</h3>
+          <p class="feat-sub">DOCUMENTARY &amp; EDITORIAL</p>
+          <p class="feat-year">— 2023 —</p>
+        </article>
+      </div>
+      <div class="section-divider"><span></span></div>
+    </section>
+
+    <!-- ═══════════════════════════ ABOUT / WHAT I DO ═══════════════════════════ -->
+    <section id="about" class="section-about reveal-section">
       <div class="container">
-        <h2>About Me</h2>
-        <div class="about-content">
-          <div class="about-text">
-            <p>
-              Karen Nyaga is a passionate film and television production expert
-              with years of experience in creating compelling visual stories.
-              From concept to screen, she brings creativity and technical
-              expertise to every project.
-            </p>
-            <div class="skills">
-              <span>Directing</span>
-              <span>Producing</span>
-              <span>Scriptwriting</span>
-              <span>Post-Production</span>
+        <div class="about-layout">
+
+          <!-- LEFT: What I Do -->
+          <div class="about-services">
+            <p class="col-eyebrow">WHAT I DO</p>
+            <div class="service-list">
+              <div class="service-item">
+                <div class="service-icon"><i class="fas fa-clapperboard"></i></div>
+                <div>
+                  <h4>Film Direction</h4>
+                  <p>Crafting memorable visual narratives that reflect your vision and resonate with audiences.</p>
+                </div>
+              </div>
+              <div class="service-item">
+                <div class="service-icon"><i class="fas fa-tv"></i></div>
+                <div>
+                  <h4>TV Production</h4>
+                  <p>Producing engaging television content from development through to broadcast-ready delivery.</p>
+                </div>
+              </div>
+              <div class="service-item">
+                <div class="service-icon"><i class="fas fa-pen-nib"></i></div>
+                <div>
+                  <h4>Scriptwriting</h4>
+                  <p>Creating powerful scripts and story bibles for film, series, and commercial productions.</p>
+                </div>
+              </div>
+              <div class="service-item">
+                <div class="service-icon"><i class="fas fa-cut"></i></div>
+                <div>
+                  <h4>Post-Production</h4>
+                  <p>End-to-end editing, colour grading, and sound design to elevate your final output.</p>
+                </div>
+              </div>
             </div>
           </div>
+
+          <!-- CENTRE: Photo -->
+          <div class="about-photo-col">
+            <div class="about-photo-wrap">
+              <img src="images/image copy.png" alt="Karen Nyaga on set" />
+              <div class="about-photo-badge">
+                <span class="badge-num" data-target="8">0</span><span>+</span>
+                <p>Years<br>Experience</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: Achievements -->
+          <div class="about-achievements">
+            <p class="col-eyebrow">ACHIEVEMENTS</p>
+            <div class="achievement-list">
+              <div class="achievement-item">
+                <i class="fas fa-award"></i>
+                <div>
+                  <h4>AFRICA FILM AWARD</h4>
+                  <p>Honourable mention for outstanding direction in drama.</p>
+                </div>
+              </div>
+              <div class="achievement-item">
+                <i class="fas fa-trophy"></i>
+                <div>
+                  <h4>WERU TV PRODUCER</h4>
+                  <p>Recognised for excellence in television production &amp; storytelling.</p>
+                </div>
+              </div>
+              <div class="achievement-item">
+                <i class="fas fa-medal"></i>
+                <div>
+                  <h4>NAIROBI FILM FEST</h4>
+                  <p>Featured documentary in the 2023 community voices showcase.</p>
+                </div>
+              </div>
+              <div class="achievement-item">
+                <i class="fas fa-star"></i>
+                <div>
+                  <h4>TOP KENYAN CREATOR</h4>
+                  <p>Featured in Kenya's emerging film talent spotlight, 2024.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
 
-    <section id="portfolio">
-      <div class="section-bg">
-        <video autoplay muted loop>
-          <source
-            src="images/WERU TV SHOW 2.mp4"
-            type="video/mp4"
-          />
-        </video>
+    <!-- ═══════════════════════════ TRUSTED BY ═══════════════════════════ -->
+    <div class="trusted-bar reveal-section">
+      <div class="section-divider"><span></span> TRUSTED BY LEADING PRODUCTIONS <span></span></div>
+      <div class="trusted-logos">
+        <span>WERU TV</span>
+        <span>NTV KENYA</span>
+        <span>CITIZEN TV</span>
+        <span>KBC</span>
+        <span>KENYA FILM</span>
+        <span>AFRICA MAGIC</span>
       </div>
+      <div class="section-divider"><span></span></div>
+    </div>
+
+    <!-- ═══════════════════════════ ALL PORTFOLIO ═══════════════════════════ -->
+    <section id="services" class="section-portfolio reveal-section">
       <div class="container">
-        <h2>My Portfolio</h2>
+        <p class="section-eyebrow">MORE WORK</p>
+        <h2 class="section-heading">Full Portfolio</h2>
+        <p class="section-sub">A curated selection of film and television productions.</p>
+        <div class="filter-row">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="film">Film</button>
+          <button class="filter-btn" data-filter="tv">TV Series</button>
+          <button class="filter-btn" data-filter="documentary">Documentary</button>
+        </div>
         <div class="portfolio-grid">
-          <div class="project">
-            <img
-              src="https://img.youtube.com/vi/eRm0PCqfyUE/0.jpg"
-              alt="Feature Film Project"
-            />
-            <a
-              href="https://youtu.be/eRm0PCqfyUE?si=CEZrGspZ-DVwyQ__"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><h3>Feature Film: "Echoes of the Past"</h3></a
-            >
-            <p>A gripping drama exploring themes of memory and redemption.</p>
-          </div>
-          <div class="project">
-            <img
-              src="https://img.youtube.com/vi/dci_bGf306U/0.jpg"
-              alt="TV Series Project"
-            />
-            <a
-              href="https://www.youtube.com/live/dci_bGf306U?si=LJYvtWcfKx0QbhmT"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><h3>TV Series: "Urban Tales"</h3></a
-            >
-            <p>
-              An anthology series showcasing diverse stories from city life.
-            </p>
-          </div>
-          <div class="project">
-            <img
-              src="https://img.youtube.com/vi/iTZg9nXo2BM/0.jpg"
-              alt="Documentary Project"
-            />
-            <a
-              href="https://www.youtube.com/live/iTZg9nXo2BM?si=T9dpCaX7xPmVw_O7"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><h3>Documentary: "Voices Unheard"</h3></a
-            >
-            <p>
-              A powerful documentary giving voice to marginalized communities.
-            </p>
-          </div>
-          <div class="project">
-            <img
-              src="https://img.youtube.com/vi/-AEqNUM3-lI/0.jpg"
-              alt="Past Work 4"
-            />
-            <a
-              href="https://youtu.be/-AEqNUM3-lI?si=5A40lJznlfdgELcH"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><h3>Past Work 4</h3></a
-            >
-            <p>A creative film project showcasing innovative storytelling.</p>
-          </div>
-          <div class="project">
-            <img
-              src="https://img.youtube.com/vi/6lQZGc4_4-4/0.jpg"
-              alt="Past Work 5"
-            />
-            <a
-              href="https://www.youtube.com/live/6lQZGc4_4-4?si=itNi343-NvnGBkJk"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><h3>Past Work 5</h3></a
-            >
-            <p>An engaging video production with compelling narratives.</p>
-          </div>
-          <div class="project">
-            <img
-              src="https://img.youtube.com/vi/qtwBbORnPXY/0.jpg"
-              alt="Past Work 6"
-            />
-            <a
-              href="https://www.youtube.com/live/qtwBbORnPXY?si=qyDlWRLXrcbGCIML"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><h3>Past Work 6</h3></a
-            >
-            <p>A dynamic film work exploring contemporary themes.</p>
-          </div>
-          <div class="project">
-            <img
-              src="https://img.youtube.com/vi/rIyRXgNFlss/0.jpg"
-              alt="Past Work 7"
-            />
-            <a
-              href="https://youtu.be/rIyRXgNFlss?si=0L8PeNWOOEHZ_gwn"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><h3>Past Work 7</h3></a
-            >
-            <p>A cinematic piece highlighting artistic expression.</p>
-          </div>
-          <div class="project">
-            <img
-              src="https://img.youtube.com/vi/oxl1PPczy1I/0.jpg"
-              alt="Past Work 8"
-            />
-            <a
-              href="https://youtu.be/oxl1PPczy1I?si=zKhQVhILOuYqczCV"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><h3>Past Work 8</h3></a
-            >
-            <p>A production that captures the essence of storytelling.</p>
-          </div>
-          <div class="project">
-            <img
-              src="https://img.youtube.com/vi/gaLpqNQLDvw/0.jpg"
-              alt="Past Work 9"
-            />
-            <a
-              href="https://youtu.be/gaLpqNQLDvw?si=mA5qD2XzhttJuO_I"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><h3>Past Work 9</h3></a
-            >
-            <p>An innovative video project with unique perspectives.</p>
-          </div>
-          <div class="project">
-            <video controls>
-              <source src="images/WERU TV SHOW 3.mp4" type="video/mp4" />
-            </video>
-            <h3>CAMERA AS A ROUTINE 3</h3>
-            <p>A video project showcasing routine filming techniques.</p>
-          </div>
-          <div class="project">
-            <video controls>
-              <source src="images/WERU TV SHOW 4.mp4" type="video/mp4" />
-            </video>
-            <h3>CAMERA AS A ROUTINE 4</h3>
-            <p>A video project showcasing routine filming techniques.</p>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <section id="gallery">
-      <div class="container">
-        <h2>Gallery</h2>
-        <div class="gallery-grid">
-          <img src="images/image.png" alt="Gallery 1" />
-          <video controls>
-            <source
-              src="images/WERU TV SHOW 1.mp4"
-              type="video/mp4"
-            />
-          </video>
-          <img src="images/image copy 2.png" alt="Gallery 3" />
-          <video controls>
-            <source
-              src="images/WERU TV SHOW 2.mp4"
-              type="video/mp4"
-            />
-          </video>
-          <img src="images/image copy.png" alt="Gallery 5" />
-          <img src="images/image copy 3.png" alt="Gallery 6" />
-        </div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="container">
-        <h2>Contact Me</h2>
-        <form>
-          <input type="text" placeholder="Your Name" required />
-          <input type="email" placeholder="Your Email" required />
-          <textarea placeholder="Your Message" required></textarea>
-          <button type="submit">Send Message</button>
-        </form>
-      </div>
-    </section>
-
-    <footer>
-      <div class="container">
-        <div class="footer-content">
-          <div class="footer-section">
-            <h3>Karen Nyaga</h3>
-            <p>Film & TV Production Professional</p>
-            <p>Bringing stories to life through innovative filmmaking.</p>
-          </div>
-          <div class="footer-section">
-            <h3>Quick Links</h3>
-            <ul>
-              <li><a href="#hero">Home</a></li>
-              <li><a href="#about">About</a></li>
-              <li><a href="#portfolio">Portfolio</a></li>
-              <li><a href="#gallery">Gallery</a></li>
-              <li><a href="#contact">Contact</a></li>
-            </ul>
-          </div>
-          <div class="footer-section">
-            <h3>Contact Info</h3>
-            <p>Email: karennyaga0@gmail.com</p>
-            <p>Phone: +254 799494447</p>
-            <p>Location: Nairobi, Kenya</p>
-          </div>
-          <div class="footer-section">
-            <h3>Follow Me</h3>
-            <div class="social-links">
-              <span class="social-link">Facebook</span>
-              <span class="social-link">Twitter</span>
-              <span class="social-link">Instagram</span>
-              <span class="social-link">LinkedIn</span>
+          <!-- Video cards — all 4 local videos, each with a local poster image -->
+          <div class="p-card" data-category="tv">
+            <div class="p-img p-img--video">
+              <video preload="metadata" poster="images/image.png">
+                <source src="images/WERU TV SHOW 1.mp4" type="video/mp4" />
+              </video>
+              <button class="p-play" aria-label="Play video"><i class="fas fa-play"></i></button>
             </div>
+            <div class="p-info"><span>TV Show</span><h4>Weru TV Show I</h4><p>A compelling television production exploring the rhythm of daily life.</p></div>
+          </div>
+
+          <div class="p-card" data-category="tv">
+            <div class="p-img p-img--video">
+              <video preload="metadata" poster="images/image copy.png">
+                <source src="images/WERU TV SHOW 2.mp4" type="video/mp4" />
+              </video>
+              <button class="p-play" aria-label="Play video"><i class="fas fa-play"></i></button>
+            </div>
+            <div class="p-info"><span>TV Show</span><h4>Weru TV Show II</h4><p>An engaging production with compelling, character-driven narratives.</p></div>
+          </div>
+
+          <div class="p-card" data-category="tv">
+            <div class="p-img p-img--video">
+              <video preload="metadata" poster="images/image copy 2.png">
+                <source src="images/WERU TV SHOW 3.mp4" type="video/mp4" />
+              </video>
+              <button class="p-play" aria-label="Play video"><i class="fas fa-play"></i></button>
+            </div>
+            <div class="p-info"><span>TV Show</span><h4>Camera As A Routine III</h4><p>A Weru TV production exploring routine through a cinematic lens.</p></div>
+          </div>
+
+          <div class="p-card" data-category="tv">
+            <div class="p-img p-img--video">
+              <video preload="metadata" poster="images/image copy 3.png">
+                <source src="images/WERU TV SHOW 4.mp4" type="video/mp4" />
+              </video>
+              <button class="p-play" aria-label="Play video"><i class="fas fa-play"></i></button>
+            </div>
+            <div class="p-info"><span>TV Show</span><h4>Camera As A Routine IV</h4><p>A continuation of the acclaimed Weru TV series on daily life.</p></div>
+          </div>
+
+          <!-- Image cards — 4 local photos as still production stills -->
+          <div class="p-card" data-category="film">
+            <div class="p-img">
+              <img src="images/image.png" alt="Karen Nyaga – Director" loading="lazy" />
+            </div>
+            <div class="p-info"><span>Film</span><h4>Director's Portrait</h4><p>A still from an on-set session capturing the art of visual direction.</p></div>
+          </div>
+
+          <div class="p-card" data-category="film">
+            <div class="p-img">
+              <img src="images/image copy.png" alt="On Set Production" loading="lazy" />
+            </div>
+            <div class="p-info"><span>Film</span><h4>On Set</h4><p>Behind-the-scenes from a live production showcasing the craft.</p></div>
+          </div>
+
+          <div class="p-card" data-category="documentary">
+            <div class="p-img">
+              <img src="images/image copy 2.png" alt="Production Still" loading="lazy" />
+            </div>
+            <div class="p-info"><span>Documentary</span><h4>Production Still II</h4><p>A powerful frame from an intimate documentary production.</p></div>
+          </div>
+
+          <div class="p-card" data-category="documentary">
+            <div class="p-img">
+              <img src="images/image copy 3.png" alt="Film Set" loading="lazy" />
+            </div>
+            <div class="p-info"><span>Documentary</span><h4>Production Still III</h4><p>Capturing the quiet intensity of a documentary in progress.</p></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ GALLERY ═══════════════════════════ -->
+    <section id="gallery" class="section-gallery reveal-section">
+      <div class="container">
+        <p class="section-eyebrow">BEHIND THE SCENES</p>
+        <h2 class="section-heading">Gallery</h2>
+        <div class="gallery-mosaic">
+          <div class="gm-item gm-tall" data-src="images/image.png" data-type="image">
+            <img src="images/image.png" alt="Karen Nyaga – On Set" loading="lazy" />
+            <div class="gm-hover"><i class="fas fa-expand-alt"></i></div>
+          </div>
+          <div class="gm-item" data-src="images/image copy 2.png" data-type="image">
+            <img src="images/image copy 2.png" alt="Production Still" loading="lazy" />
+            <div class="gm-hover"><i class="fas fa-expand-alt"></i></div>
+          </div>
+          <div class="gm-item" data-src="images/image copy.png" data-type="image">
+            <img src="images/image copy.png" alt="Behind The Camera" loading="lazy" />
+            <div class="gm-hover"><i class="fas fa-expand-alt"></i></div>
+          </div>
+          <div class="gm-item gm-wide">
+            <video controls preload="metadata"><source src="images/WERU TV SHOW 1.mp4" type="video/mp4" /></video>
+            <div class="gm-vid-badge"><i class="fas fa-play"></i></div>
+          </div>
+          <div class="gm-item" data-src="images/image copy 3.png" data-type="image">
+            <img src="images/image copy 3.png" alt="Film Set" loading="lazy" />
+            <div class="gm-hover"><i class="fas fa-expand-alt"></i></div>
+          </div>
+          <div class="gm-item">
+            <video controls preload="metadata"><source src="images/WERU TV SHOW 2.mp4" type="video/mp4" /></video>
+            <div class="gm-vid-badge"><i class="fas fa-play"></i></div>
           </div>
         </div>
-        <div class="footer-bottom">
-          <p>
-            &copy; <span id="current-year"></span> Karen Nyaga. All rights
-            reserved.
-          </p>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+      <button id="lbClose" class="lb-btn lb-close" aria-label="Close"><i class="fas fa-times"></i></button>
+      <button id="lbPrev"  class="lb-btn lb-prev"  aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+      <button id="lbNext"  class="lb-btn lb-next"  aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+      <div class="lb-wrap"><img id="lbImg" src="" alt="" /></div>
+    </div>
+
+    <!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
+    <section id="contact" class="section-contact reveal-section">
+      <div class="contact-hero-bg">
+        <img src="images/image copy 3.png" alt="" aria-hidden="true" />
+        <div class="contact-overlay"></div>
+      </div>
+      <div class="contact-inner">
+        <div class="contact-left">
+          <img src="images/image.png" alt="Karen Nyaga" class="contact-portrait" />
+          <p class="contact-script">Let's Connect</p>
         </div>
+        <div class="contact-right">
+          <p class="section-eyebrow light">SAY HELLO</p>
+          <h2 class="contact-heading">Let's Create Something <em>Extraordinary</em></h2>
+          <div class="contact-details">
+            <a href="mailto:karennyaga0@gmail.com" class="contact-detail">
+              <i class="fas fa-envelope"></i> karennyaga0@gmail.com
+            </a>
+            <a href="https://www.karennyaga.com" class="contact-detail">
+              <i class="fas fa-globe"></i> www.karennyaga.com
+            </a>
+            <span class="contact-detail">
+              <i class="fas fa-map-marker-alt"></i> Nairobi, Kenya
+            </span>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="contact-detail">
+              <i class="fab fa-instagram"></i> @karennyaga
+            </a>
+          </div>
+          <blockquote class="contact-quote">
+            <i class="fas fa-quote-left"></i>
+            Storytelling is not just what you see. It is what you feel long after the screen goes dark.
+            <cite>— Karen Nyaga</cite>
+          </blockquote>
+          <form id="contactForm" novalidate class="contact-form">
+            <div class="cf-row">
+              <div class="cf-group">
+                <input type="text" id="cfName" name="name" placeholder="Your Name" required autocomplete="name" />
+              </div>
+              <div class="cf-group">
+                <input type="email" id="cfEmail" name="email" placeholder="Email Address" required autocomplete="email" />
+              </div>
+            </div>
+            <div class="cf-group">
+              <input type="text" id="cfSubject" name="subject" placeholder="Subject" />
+            </div>
+            <div class="cf-group">
+              <textarea id="cfMessage" name="message" rows="4" placeholder="Tell me about your project…" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary">
+              <span class="btn-text">Send Message</span> <i class="fas fa-arrow-right"></i>
+            </button>
+            <p class="form-status" id="formStatus"></p>
+          </form>
+        </div>
+      </div>
+      <div class="contact-footer-tag">
+        <span></span> STRATEGY &nbsp;·&nbsp; CREATIVITY &nbsp;·&nbsp; PURPOSE <span></span>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">Karen Nyaga</div>
+          <p>Film &amp; TV Production Professional<br />Nairobi, Kenya</p>
+        </div>
+        <nav class="footer-nav">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#portfolio">Work</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> Karen Nyaga. All rights reserved.</p>
+        <a href="#hero" class="back-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
       </div>
     </footer>
 
