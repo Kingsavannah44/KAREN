@@ -399,7 +399,10 @@ nav#navLinks {
 }
 .feat-card:hover .feat-img-wrap img { transform:scale(1.05); filter:sepia(.1) brightness(.95); }
 
-/* Video inside featured cards — uses poster, fills the frame */
+/* Video inside featured cards — no poster, JS seeks to first frame */
+.feat-video-wrap {
+  background: var(--text-dark);   /* fallback before frame loads */
+}
 .feat-video-wrap video {
   width:100%; height:100%; object-fit:cover;
   display:block;
@@ -609,17 +612,18 @@ nav#navLinks {
 }
 .p-card:hover .p-img img { transform:scale(1.05); }
 
-/* Video card: show poster at full size, hide native controls until playing */
+/* Video card: fills container like an image, shows real first frame */
 .p-img--video {
-  background: var(--burgundy);
+  background: var(--text-dark);   /* dark fallback while frame loads */
 }
 .p-img--video video {
-  width:100%; height:100%; object-fit:cover;
-  display:block;
-  /* poster shows naturally before play */
+  width: 100%; height: 100%; object-fit: cover;
+  display: block;
+  /* No poster — browser renders its own first frame via JS seek */
 }
+/* Once playing, sit naturally inside the fixed-height container */
 .p-img--video video.is-playing {
-  z-index:2; position:relative;
+  position: relative; z-index: 2;
 }
 
 /* Play button overlay — button style, always visible on video cards */

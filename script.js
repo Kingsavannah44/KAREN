@@ -137,6 +137,29 @@ window.addEventListener('load', () => {
   });
 })();
 
+/* ── Video First-Frame Thumbnails ───────────────────────────
+   For every <video data-seek="X"> seek to X seconds once metadata
+   loads so the browser renders the real video frame as thumbnail.
+   Reset to 0 before playing so it starts from the beginning.
+──────────────────────────────────────────────────────────── */
+(function () {
+  document.querySelectorAll('video[data-seek]').forEach(video => {
+    const seekTime = parseFloat(video.dataset.seek) || 0.5;
+
+    function applySeek() {
+      if (video.readyState >= 1) {           // HAVE_METADATA
+        video.currentTime = seekTime;
+      }
+    }
+
+    if (video.readyState >= 1) {
+      applySeek();
+    } else {
+      video.addEventListener('loadedmetadata', applySeek, { once: true });
+    }
+  });
+})();
+
 /* ── Inline Video Play Buttons ──────────────────────────────── */
 /* Handles both .feat-play--video (featured) and .p-play on .p-img--video (grid) */
 (function () {
@@ -145,6 +168,8 @@ window.addEventListener('load', () => {
     if (!video || !btn) return;
 
     btn.addEventListener('click', () => {
+      // Reset to start before playing
+      video.currentTime = 0;
       // Hide the overlay
       btn.classList.add('hidden');
       // Show native controls and play
@@ -153,9 +178,16 @@ window.addEventListener('load', () => {
       video.play().catch(() => {});
     });
 
-    // If user pauses or ends, restore the overlay
-    video.addEventListener('pause',  () => { btn.classList.remove('hidden'); });
-    video.addEventListener('ended',  () => { btn.classList.remove('hidden'); });
+    // Restore overlay when video pauses or ends; re-seek for thumbnail
+    function restoreThumb() {
+      btn.classList.remove('hidden');
+      const seekTime = parseFloat(video.dataset.seek) || 0.5;
+      // Small delay lets the browser render after pause
+      setTimeout(() => { video.currentTime = seekTime; }, 50);
+    }
+
+    video.addEventListener('pause', restoreThumb);
+    video.addEventListener('ended', restoreThumb);
   }
 
   // Featured work video cards
